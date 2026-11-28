@@ -1,28 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Basic page settings -->
   <meta charset="UTF-8" />
+  <!-- Makes the page scale correctly on phones and tablets -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Am I Cooked?</title>
+  <title>AM I COOKED?</title>
+
+  <!-- Free fonts from Google Fonts (no account or payment needed) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Our own styles -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <h1>Am I Cooked? 🍳</h1>
-    <p class="subtitle">Describe your situation and find out.</p>
+  <!-- Decorative glowing blobs in the background -->
+  <div class="glow glow-1" aria-hidden="true"></div>
+  <div class="glow glow-2" aria-hidden="true"></div>
 
-    <form id="cook-form">
-      <textarea id="situation" rows="4" placeholder="e.g. Exam tomorrow, haven't opened the book..." required></textarea>
-      <button type="submit">Check</button>
-    </form>
+  <main class="app">
 
-    <section id="result" class="result hidden" aria-live="polite">
-      <div id="verdict-emoji" class="emoji"></div>
-      <h2 id="verdict-title"></h2>
-      <p id="verdict-text"></p>
+    <!-- ===================== SCREEN 1: START ===================== -->
+    <section id="start-screen" class="screen active">
+      <div class="emoji-big">🍳</div>
+      <h1 class="title">AM I <span class="highlight">COOKED?</span></h1>
+      <p class="subtitle">
+        Five brutally honest questions. One score out of 100.
+        Zero emotional support.
+      </p>
+      <button id="start-btn" class="btn btn-primary">Find out 🔥</button>
     </section>
+
+    <!-- ===================== SCREEN 2: QUIZ ====================== -->
+    <section id="quiz-screen" class="screen">
+      <!-- Progress text and bar -->
+      <div class="progress-info">
+        <span id="question-counter">Question 1 of 5</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <!-- The question text is filled in by JavaScript -->
+      <h2 id="question-text" class="question"></h2>
+
+      <!-- The answer buttons are created by JavaScript -->
+      <div id="answers" class="answers"></div>
+    </section>
+
+    <!-- ===================== SCREEN 3: RESULT ==================== -->
+    <section id="result-screen" class="screen">
+      <p class="result-label">Your cooked level</p>
+
+      <!-- The score number counts up with an animation -->
+      <div class="score">
+        <span id="score-number">0</span><span class="score-max">/100</span>
+      </div>
+
+      <!-- A bar that fills to show the score visually -->
+      <div class="meter">
+        <div id="meter-fill" class="meter-fill"></div>
+      </div>
+
+      <div id="result-emoji" class="emoji-big"></div>
+      <h2 id="result-title" class="result-title"></h2>
+      <p id="result-message" class="result-message"></p>
+
+      <button id="restart-btn" class="btn btn-secondary">Try again 🔁</button>
+    </section>
+
   </main>
 
+  <!-- Our JavaScript. It goes at the end so the HTML above exists first. -->
   <script src="script.js"></script>
 </body>
 </html>

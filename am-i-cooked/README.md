@@ -1,19 +1,22 @@
-# Am I Cooked?
+# AM I COOKED?
 
-A tiny HTML, CSS and JavaScript project. Describe your situation and get a verdict.
+A dark-themed quiz made with plain HTML, CSS and JavaScript. Answer five questions
+and get a "cooked score" out of 100, plus a sarcastic verdict.
 
-## Run
+## How to run it
 
-Open `index.html` in a browser, or serve the folder:
-
-```sh
-python3 -m http.server 8000
-```
-
-Then visit http://localhost:8000.
+Double-click `index.html` to open it in your browser. That's it.
 
 ## Files
 
-- `index.html` – page markup
-- `style.css` – styles (supports light and dark mode)
-- `script.js` – verdict logic
+| File | What it does |
+|------|--------------|
+| `index.html` | The structure: the three screens (start, quiz, result) and their buttons. |
+| `style.css` | The look: dark colors, fonts, animations, and phone/tablet layout. |
+| `script.js` | The behavior: the questions, scoring, switching screens, and the results. |
+
+## Easy things to change
+
+- **Questions:** edit the `questions` list at the top of `script.js`.
+- **Result messages:** edit the `results` list in `script.js`.
+- **Colors:** edit the variables at the top of `style.css` (under `:root`).
