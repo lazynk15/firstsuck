@@ -3,6 +3,7 @@
    Change these values to restyle the whole app in one place.
    ============================================================ */
 :root {
+  color-scheme: dark;       /* tells the browser this is a dark page */
   --bg: #0b0b12;            /* page background */
   --card: #15151f;          /* main card */
   --card-border: #262636;
@@ -31,7 +32,11 @@ body {
   display: flex;               /* flexbox centers the card */
   align-items: center;         /* vertical center */
   justify-content: center;     /* horizontal center */
-  padding: 16px;
+  /* 16px of space around the card, plus extra room for
+     notches or rounded screen corners on phones and iPads */
+  padding-block: 16px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
   background: var(--bg);
   color: var(--text);
   font-family: "Inter", system-ui, sans-serif;
