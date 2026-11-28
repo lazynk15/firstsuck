@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Am I Cooked?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Am I Cooked? 🍳</h1>
+    <p class="subtitle">Describe your situation and find out.</p>
+
+    <form id="cook-form">
+      <textarea id="situation" rows="4" placeholder="e.g. Exam tomorrow, haven't opened the book..." required></textarea>
+      <button type="submit">Check</button>
+    </form>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div id="verdict-emoji" class="emoji"></div>
+      <h2 id="verdict-title"></h2>
+      <p id="verdict-text"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
