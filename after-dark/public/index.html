@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="rating" content="adult" />
+  <meta name="rating" content="RTA-5042-1996-1400-1577-RTA" />
+  <title>After Dark</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="age-gate" class="overlay" hidden>
+    <div class="card gate">
+      <div class="logo big">After<span>Dark</span></div>
+      <h2>Adults only</h2>
+      <p>This site contains adult content and conversations. You must be <strong>18 or older</strong> (or the age of majority where you live) to enter.</p>
+      <div class="row">
+        <button class="btn primary" id="gate-yes">I'm 18 or older — enter</button>
+        <a class="btn ghost" href="https://www.google.com">Leave</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="top">
+    <a href="#/explore" class="logo">After<span>Dark</span></a>
+    <nav id="nav"></nav>
+  </header>
+
+  <main id="view"></main>
+  <div id="toast" hidden></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
