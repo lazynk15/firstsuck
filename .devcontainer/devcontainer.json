@@ -1,0 +1,10 @@
+{
+  "name": "After Dark",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "cd after-dark && npm install",
+  "postAttachCommand": "cd after-dark && npm start",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "After Dark", "onAutoForward": "openBrowser" }
+  }
+}
